@@ -81,4 +81,33 @@ A rendszer 7 interfészt nyújt:
 A rendszer szempontjából a két adatbázis (Felhasználói és CAFF) kritikus. A jelszó titkosítandó és a szerepkörökhöz hasonlóan csak a megfelelő egyének változtathatják meg. Ugyanez igaz a CAFF fájlok tartalmára is. A személyes adatok pedig magas érzékenységű adatok. Ezek a szabályok az adatokhoz kapcsolódó interfészekre is vonatkoznak.
 
 ## A rendszer viselkedése
+A rendszer viselkedését bemutató szekvenciadiagrammok a következők:
+### Kép letöltése:
+![](https://github.com/lapincsmatyas/KeneEgyCsapatnev/blob/documentation/doc/img/seq_image_download.png)
+
+### Kép feltöltése:
+![](https://github.com/lapincsmatyas/KeneEgyCsapatnev/blob/documentation/doc/img/seq_image_upload.png)
+
+### Képek böngészése:
+![](https://github.com/lapincsmatyas/KeneEgyCsapatnev/blob/documentation/doc/img/seq_browse.png)
+
+### Megjegyzés hozzáadása:
+![](https://github.com/lapincsmatyas/KeneEgyCsapatnev/blob/documentation/doc/img/seq_add_comment.png)
+
+### Bejelentkezés:
+![](https://github.com/lapincsmatyas/KeneEgyCsapatnev/blob/documentation/doc/img/seq_login.png)
+
+### Regisztráció:
+![](https://github.com/lapincsmatyas/KeneEgyCsapatnev/blob/documentation/doc/img/seq_reg.png)
+
+### Adatok módosítása:
+
+Adminisztrátor:
+
+![](https://github.com/lapincsmatyas/KeneEgyCsapatnev/blob/documentation/doc/img/seq_change_admin_data.png)
+
+Felhasználó:
+
+![](https://github.com/lapincsmatyas/KeneEgyCsapatnev/blob/documentation/doc/img/seq_change_user_data.png)
+
 # Tesztelési terv
