@@ -21,13 +21,41 @@ Az alábbi ábrán látható a felhasználóhoz és az adminisztrátorhoz köthe
 ![](https://github.com/lapincsmatyas/KeneEgyCsapanev/blob/documentation/doc/img/use-case.png)
 
 ## Biztonsági követelmények és célok
-A webáruházat felhasználók és adminisztrátorok használják. A rendszer a felhasználók adatait és a feltöltött CAFF képfájlokat kezeli. A felhasználók és adminisztrátorok viselkedése nem kontrolált, a velük történő interakció bizalmi kérdéseket vet fel.
+A webáruházat felhasználók és adminisztrátorok használják. A rendszer a felhasználók adatait és a feltöltött CAFF képfájlokat kezeli. A felhasználók és adminisztrátorok viselkedése nem kontrollált, a velük történő interakció bizalmi kérdéseket vet fel.
 
 ![](https://github.com/lapincsmatyas/KeneEgyCsapanev/blob/documentation/doc/img/environment.png)
 
 A webáruház biztonsági követelményei a CIA+AAA kategóriákra bontva:
 
-**!!TODO!! - Linda**
+* Bizalmasság (confidentiality)
+  * A felhasználók személyes adatait csak ők maguk, valamint az adiminsztrátorok láthatják. Utóbbiak számára azért kell hozzáférhetőnek lennie a személyes adatoknak, mivel hibakezelés során ezek módosítására szükség lehet.
+  * A felhasználók korábbi leadott rendeléseit csak ők maguk, illetve az adminisztrátorok láthatják. Az adminisztrátorok számára hibakezelési okok miatt kell ennek megismerhetőnek lennie.
+  * Az adminisztrátorok minden felhasználó személyes adatait, rendelési előzményeit, illetve minden képet és a hozzá tartozó adatokat megismerhetnek.
+
+* Integritás (integrity)
+  * A felhasználók csak a személyes adataikat módosíthatják.
+  * A felhasználók csak saját maguk számára tehetnek be egy képet a kosárba.
+  * A felhasználók tölthetnek fel új képeket.
+  * A felhasználók megjegyzéseket fűzhetnek hozzá bármely képhez.
+  * A felhasználók bármely képet letölthetik.
+  * A felhasználók az összes kép között kereshetnek.
+  * Az adminisztrátorok módosíthatnak és törölhetnek képeket.
+  * Az adminisztrátorok módosíthatják a felhasználók személyes adatait.
+
+* Elérhetőség (availability)
+  * A felhasználók bármikor tölthetnek fel, tölthetnek le, kereshetnek képeket, illetve fűzhetnek megjegyzést képekhez.
+  * Az adminisztrátorok bármikor módosíthatnak és törölhetnek képeket.
+  * Az adminisztrátorok bármikor módosíthatnak felhasználói személyes adatokat.
+
+* Autentikáció (authentication)
+  * A webáruház funkcióit a felhasználók és az adminisztrátorok bejelentkezés után használhatják.
+  * A felhasználók regisztrálhatnak a rendszerbe.
+
+* Autorizáció (authorization)
+  * A képet törlése és módosítása, valamint a felhasználói személyes adatok módosítása szerepkörhöz kötött tevékenység.
+
+* Auditálás (auditing)
+  * A felhasználók tevékenységét naplózni kell.
 
 # Threat Assessment
 ## Assetek megállapítása
