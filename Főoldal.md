@@ -1,4 +1,3 @@
-# Főoldal
 Kéne egy csapatnév csapat Számítógép-biztonság tárgyhoz tartozó házi feladatának megoldása.
 
 ## Megoldások:
