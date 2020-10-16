@@ -32,9 +32,53 @@ A webáruház biztonsági követelményei a CIA+AAA kategóriákra bontva:
 # Threat Assessment
 ## Assetek megállapítása
 **!!TODO!! - Viki**
-## Támadó modell kidolgozása
-# Szükséges biztonsági funkcionalitások
+
+## Támadó modell és a szükséges biztonsági funkcionalitások
+
+A STRIDE alapján az alábbi fontosabb támadási lehetőségek léphetnek fel. Az egyes lehetőségek mellett a hozzájuk kapcsolódó biztonsági funkcionalitás is megtalálható.
+
+* Megszemélyesítés (Spoofing)
+  * Egy hallgató adminisztrátornak tetteti magát, így módosíthatja és megtekintheti más felhasználók személyes adatait
+  * Bizt. funk.: az adott tevékenységeket csak a megfelelő szerepkörbe tartozó felhasználók hajthatják végre. Ehhez szerep alapú autorizációs megoldás kell.
+* Hamisítás (Tampering)
+  * A támadó módosíthatja a komponensek közötti kéréseket, a komponensek viselkedését, a szerepköröket, az adatbázisban lévő fájlokat, de a hálózaton érkező fájlokat is.
+  * Bizt. funk.: A tárolt adatok és a mozgásban lévő adatok védelmére a használt technológiának megfelelő védelmi mechanizmusok használata.
+* Tevékenységek letagadása (Repudiation)
+  * A felhasználók letagadhatják, hogy ők letöltöttek egy képet, vagy az adminisztrátor letagadhatja, hogy ő módosított egy személyes adatot.
+  * Bizt. funk.: Az adminok és felhasználók tevékenységének monitorozása, logolása.
+* Információszivárgás:
+  * A támadó célja lehet a rendszerben tárolt személyes adatok, vagy egyéb információk (jelszavak, képek) szivárogtatása.
+  * Bizt. funk.: Az érzékeny adatokat titkosítanunk kell.
+* Szolgáltatás-megtagadás
+  * A támadó célja lehet, hogy megadott idősávban a szolgáltatás ne legyen elérhető.
+  * Bizt. funk.: A rendszert fel kell készíteni arra, hogy az ilyen jellegű támadásokat észrevegye.
+* Jogosultsági szint emelése
+  * A támadó célja lehet, hogy egyes felhasználók jogosultsági szintjét az adminisztrátori szintre emelje
+  * Bizt. funk.: Megfelelő autorizációs folyamatra van szükség.
+
 # Architektúra tervek
 ## A rendszer struktúrája
+A rendszer komponensdiagramja itt látható:
+
+![](https://github.com/lapincsmatyas/KeneEgyCsapatnev/blob/documentation/doc/img/component.png)
+
+A rendszer 7 interfészt nyújt:
+* Fiók létrehozása
+  * a felhasználó ezen az interfészen keresztül regisztrálhat a webáruházba
+* Bejelentkezés
+  * a felhasználó ezen az interfészen keresztül jelentkezhet be a webáruházba
+* Adatmódosítás
+  * a felhasználó ezen az interfészen keresztül módosíthatja az adatait (sima felhasználók csak a sajátjukat, adminok mindenkiét)
+* Adatlekérdezés
+  * a felhasználó ezen az interfészen keresztül kérheti le a felhasználókhoz kapcsolódó adatokat
+* CAFF feltöltés
+  * a felhasználó ezen az interfészen keresztül tölthet fel CAFF fájlokat
+* CAFF letöltés
+  * a felhasználó ezen az interfészen keresztül tölthet le CAFF fájlokat
+* CAFF listázás
+  * a felhasználó ezen az interfészen keresztül kérheti le a rendszerben található CAFF fájlok adatait
+
+A rendszer szempontjából a két adatbázis (Felhasználói és CAFF) kritikus. A jelszó titkosítandó és a szerepkörökhöz hasonlóan csak a megfelelő egyének változtathatják meg. Ugyanez igaz a CAFF fájlok tartalmára is. A személyes adatok pedig magas érzékenységű adatok. Ezek a szabályok az adatokhoz kapcsolódó interfészekre is vonatkoznak.
+
 ## A rendszer viselkedése
 # Tesztelési terv
