@@ -21,7 +21,7 @@ Az alábbi ábrán látható a felhasználóhoz és az adminisztrátorhoz köthe
 ![](https://github.com/lapincsmatyas/KeneEgyCsapanev/blob/documentation/doc/img/use-case.png)
 
 ## Biztonsági követelmények és célok
-A tanulmányi rendszert felhasználók és adminisztrátorok használják. A rendszer a felhasználók adatait és a feltöltött CAFF képfájlokat kezeli. A felhasználók és adminisztrátorok viselkedése nem kontrolált, a velük történő interakció bizalmi kérdéseket vet fel.
+A webáruházat felhasználók és adminisztrátorok használják. A rendszer a felhasználók adatait és a feltöltött CAFF képfájlokat kezeli. A felhasználók és adminisztrátorok viselkedése nem kontrolált, a velük történő interakció bizalmi kérdéseket vet fel.
 
 ![](https://github.com/lapincsmatyas/KeneEgyCsapanev/blob/documentation/doc/img/environment.png)
 
