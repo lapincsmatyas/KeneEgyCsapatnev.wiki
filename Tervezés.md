@@ -144,3 +144,4 @@ A funkcionális követelményeknek való megfelelést unit tesztekkel, a biztons
 * natív komponens: afl és Valgrind alkalmazásával
 * szerver oldal (Java Spring): SpotBugs és Spring Security használatával
 * kliens oldal (Angular): Angular beépített védelmével
+Mind a szerver, mind pedig a kliens oldalt IntelliJ IDEA környezetben fejlesztjük, ennek a beépített biztonsági funkcióit felhasználva.
