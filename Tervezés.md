@@ -73,7 +73,7 @@ A rendszer üzemeltetéséhez elengedhetetlen eszközök tartoznak ide. Ezek a f
 Esetünkben a felhasználók, valamint az adminisztrátorok alkotják ezt a csoportot, hiszen ők azok a személyek, akik majd használni fogják a kész terméket.
 
 ### Logikai assetek
-A felhasználók az alkalmazásunkat böngésző segítségével fogják tudni használni. Mivel a funkciók elérése regisztrációhoz és bejelentkezéshez kötött, ezért szükségünk lesz egy autentikációt megvalósító komponensre, amely a felhasználó adatait tudva képes eldönteni, hogy a személy használhatja-e az alkalmazást vagy sem. Ehhez el kell érnie a komponensnek az adatbázist, amelyben a felhasználói adatokat tároljuk. 
+A felhasználók az alkalmazásunkat böngésző segítségével fogják tudni használni. Mivel a funkciók elérése regisztrációhoz és bejelentkezéshez kötött, ezért szükségünk lesz egy autentikációt megvalósító komponensre, amely a regisztrált felhasználók adatait tudva képes eldönteni, hogy ki használhatja az alkalmazást. Ehhez el kell érnie a komponensnek az adatbázist, amelyben a felhasználói adatokat tároljuk. 
 Mivel bizonyos funkciókat csak az adminisztrátor érhet el, ezért szükségünk lesz egy hozzáférés-védelmet megvalósító komponensre, aki tisztában van vele, hogy melyik bejelentkezett személynek milyen jogosultságai vannak. Ennek a komponensnek szüksége van az aktuális időre a kérések engedélyezéséhez vagy tiltásához. 
 A feltöltött CAFF-okat külön komponens fogja kezelni, melynek feladata, hogy menedzselje a lehetséges műveleteket, pl létrehozás/törlés/módosítás.
  
