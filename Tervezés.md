@@ -52,7 +52,7 @@ A webáruház biztonsági követelményei a CIA+AAA kategóriákra bontva:
   * A felhasználók regisztrálhatnak a rendszerbe.
 
 * Autorizáció (authorization)
-  * A képet törlése és módosítása, valamint a felhasználói személyes adatok módosítása szerepkörhöz kötött tevékenység.
+  * A képek törlése és módosítása, valamint a felhasználói személyes adatok módosítása szerepkörhöz kötött tevékenység.
 
 * Auditálás (auditing)
   * A felhasználók tevékenységét naplózni kell.
@@ -66,7 +66,7 @@ A webáruház biztonsági követelményei a CIA+AAA kategóriákra bontva:
 A STRIDE alapján az alábbi fontosabb támadási lehetőségek léphetnek fel. Az egyes lehetőségek mellett a hozzájuk kapcsolódó biztonsági funkcionalitás is megtalálható.
 
 * Megszemélyesítés (Spoofing)
-  * Egy hallgató adminisztrátornak tetteti magát, így módosíthatja és megtekintheti más felhasználók személyes adatait
+  * Egy felhasználó adminisztrátornak tetteti magát, így módosíthatja és megtekintheti más felhasználók személyes adatait
   * Bizt. funk.: az adott tevékenységeket csak a megfelelő szerepkörbe tartozó felhasználók hajthatják végre. Ehhez szerep alapú autorizációs megoldás kell.
 * Hamisítás (Tampering)
   * A támadó módosíthatja a komponensek közötti kéréseket, a komponensek viselkedését, a szerepköröket, az adatbázisban lévő fájlokat, de a hálózaton érkező fájlokat is.
@@ -139,3 +139,7 @@ Felhasználó:
 ![](https://github.com/lapincsmatyas/KeneEgyCsapatnev/blob/documentation/doc/img/seq_change_user_data.png)
 
 # Tesztelési terv
+A funkcionális követelményeknek való megfelelést unit tesztekkel, a biztonsági követelményeknek való megfelelést pedig az alábbiak szerint tervezzük ellenőrizni:
+* natív komponens: afl és Valgrind alkalmazásával
+* szerver oldal (Java): statikus elemzés SpotBugs segítségével, valamint secure coding standard szabályok figyelése Framework for Secure Coding plugin használatával
+* kliens oldal (Angular): Veracode alkalmazásával
