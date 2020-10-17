@@ -141,5 +141,5 @@ Felhasználó:
 # Tesztelési terv
 A funkcionális követelményeknek való megfelelést unit tesztekkel, a biztonsági követelményeknek való megfelelést pedig az alábbiak szerint tervezzük ellenőrizni:
 * natív komponens: afl és Valgrind alkalmazásával
-* szerver oldal (Java): statikus elemzés SpotBugs segítségével, valamint secure coding standard szabályok figyelése Framework for Secure Coding plugin használatával
-* kliens oldal (Angular): Veracode alkalmazásával
+* szerver oldal (Java Spring): SpotBugs és Spring Security használatával
+* kliens oldal (Angular): Angular beépített védelmével
