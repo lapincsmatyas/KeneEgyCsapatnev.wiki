@@ -56,6 +56,7 @@ A webáruház biztonsági követelményei a CIA+AAA kategóriákra bontva:
 
 * Auditálás (auditing)
   * A felhasználók tevékenységét naplózni kell.
+  * Az adminisztrátorok tevékenységét naplózni kell.
 
 # Threat Assessment
 ## Assetek megállapítása
@@ -156,8 +157,9 @@ Felhasználó:
 ![](https://github.com/lapincsmatyas/KeneEgyCsapatnev/blob/documentation/doc/img/seq_change_user_data.png)
 
 # Tesztelési terv
-A funkcionális követelményeknek való megfelelést unit tesztekkel, a biztonsági követelményeknek való megfelelést pedig az alábbiak szerint tervezzük ellenőrizni:
+A funkcionális követelményeknek való megfelelést unit tesztekkel (Java: JUnit, Typescript: Jasmine), a biztonsági követelményeknek való megfelelést pedig az alábbiak szerint tervezzük ellenőrizni:
 * natív komponens: afl és Valgrind alkalmazásával
 * szerver oldal (Java Spring): SpotBugs és Spring Security használatával
-* kliens oldal (Angular): Angular beépített védelmével
-Mind a szerver, mind pedig a kliens oldalt IntelliJ IDEA környezetben fejlesztjük, ennek a beépített biztonsági funkcióit felhasználva.
+* kliens oldal (Angular - Typescript): Angular fejlesztői által publikált best practice-ek alkalmazásával, statikus kódelemzéshez ESLint használatával.
+
+Mind a szerver, mind pedig a kliens oldalt IntelliJ IDEA környezetben fejlesztjük, ennek a beépített biztonsági funkcióit felhasználva (pl.: SpotBugs plugin).
