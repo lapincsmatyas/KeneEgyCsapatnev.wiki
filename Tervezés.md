@@ -59,7 +59,8 @@ A webáruház biztonsági követelményei a CIA+AAA kategóriákra bontva:
 
 # Threat Assessment
 ## Assetek megállapítása
-**!!TODO!! - Viki**
+
+![](https://github.com/lapincsmatyas/KeneEgyCsapatnev/blob/documentation/img/thread%20diag.jpg)
 
 ## Támadó modell és a szükséges biztonsági funkcionalitások
 
