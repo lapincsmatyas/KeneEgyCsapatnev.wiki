@@ -1,1 +1,1 @@
-[Fejlesztői dokumentáció](asd)
+[Fejlesztői dokumentáció](https://github.com/lapincsmatyas/KeneEgyCsapatnev/wiki/Fejleszt%C5%91i-dokument%C3%A1ci%C3%B3)
