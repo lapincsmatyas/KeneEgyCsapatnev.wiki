@@ -33,4 +33,4 @@ A félév során a projektet folyamatosan verziókövetve githubon kell fejleszt
 # Megoldás:
 * [Tervezés](https://github.com/lapincsmatyas/KeneEgyCsapanev/wiki/Tervez%C3%A9s)
 * [Natív komponens](https://github.com/lapincsmatyas/KeneEgyCsapatnev/wiki/Nat%C3%ADv-komponens)
-* Implementáció és tesztelés
+* [Implementáció és tesztelés](https://github.com/lapincsmatyas/KeneEgyCsapatnev/wiki/Implement%C3%A1ci%C3%B3-%C3%A9s-tesztel%C3%A9s)
