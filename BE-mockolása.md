@@ -1,4 +1,4 @@
-A backend mockolásához a JSON Server-t használjuk.
+A backend mockolásához a [JSON Server](https://github.com/typicode/json-server)-t használjuk.
 
 Az src/mock/mock_objects.json fáljban találhatóak az objektumok, amiket a szerver visszaküld a kérésekkor.
 
