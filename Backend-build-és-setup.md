@@ -1,4 +1,4 @@
-A backend Eclipse fejlesztőkörnyezetben lévő futtatásához szükséges telepíteni először a Spring Tools plugint, melyet az Eclipse Marketplace-en keresztül érünk el.
+A backend Eclipse fejlesztőkörnyezetben lévő futtatásához szükséges telepíteni először a Spring Tools plugint, melyet az Eclipse Marketplace-en keresztül érünk el. IntelliJ használatával pedig az alábbi kóddal tudjuk majd futtatni: mvn spring-boot:run.
 
 [Plugin telepítése](https://www.eclipse.org/community/eclipse_newsletter/2018/february/springboot.php)
 
