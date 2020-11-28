@@ -3,7 +3,8 @@ A backend mockolásához a JSON Server-t használjuk.
 Az src/mock/mock_objects.json fáljban találhatóak az objektumok, amiket a szerver visszaküld a kérésekkor.
 
 Pl.:
-`{
+```
+{
   "caff": {
       "id": 1,
       "name": "Beautiful Scenery",
@@ -15,7 +16,8 @@ Pl.:
           "comment": "Nagyon szép ez a kép"
         }
     }
-}`
+}
+```
 
 A mock server a `json-server --watch <mock_object.json fájl>` paranccsal indítható. Alapértelmezetten a 3000-es porton. 
 
