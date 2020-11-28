@@ -22,14 +22,16 @@ Pl.:
 A mock server a `json-server --watch <mock_object.json fájl>` paranccsal indítható. Alapértelmezetten a 3000-es porton. 
 
 A http://localhost:3000/caff végpont hívására a szerver az alábbi objektummal tér vissza, ha mock_object.json tartalma a fenti példa:
-{`
-      `"id": 1,`
-      `"name": "Beautiful Scenery",`
-      `"preview": "https://picsum.photos/300/200",`
-      `"comments": [`
-        `{`
-          `"id": 1,`
-          `"username": "test.user",`
-          `"comment": "Nagyon szép ez a kép"`
-        `}`
-    `}`
+```
+{
+  "id": 1,
+  "name": "Beautiful Scenery",
+  "preview": "https://picsum.photos/300/200",
+  "comments": [
+  {
+    "id": 1,
+    "username": "test.user",
+    "comment": "Nagyon szép ez a kép"
+  }
+}
+```
