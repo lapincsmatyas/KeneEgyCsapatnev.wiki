@@ -1,1 +1,1 @@
-[Backend build és setup](https://github.com/lapincsmatyas/KeneEgyCsapatnev/wiki/Backend build és setup)
+[Backend build és setup](https://github.com/lapincsmatyas/KeneEgyCsapatnev/wiki/Backend-build-%C3%A9s-setup)
