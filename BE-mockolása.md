@@ -35,3 +35,5 @@ A http://localhost:3000/caff végpont hívására a szerver az alábbi objektumm
   }
 }
 ```
+
+A mockolt BE a Lorem Picsum API-t használja ([https://picsum.photos/](https://picsum.photos/), ami random képpel tér vissza a megadott méretben. A böngés cachelése miatt oldalmegjelenítésenként az összes caff preview azonos.
