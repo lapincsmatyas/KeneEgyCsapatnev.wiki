@@ -21,7 +21,7 @@ Pl.:
 }
 ```
 
-A mock server a `json-server --watch <mock_object.json fájl>` paranccsal indítható. Alapértelmezetten a 3000-es porton. 
+A mock server a `json-server --watch <mock_object.json fájl> --router <routes.json file>` paranccsal indítható. Alapértelmezetten a 3000-es porton. 
 
 A http://localhost:3000/caff végpont hívására a szerver az alábbi objektummal tér vissza, ha mock_object.json tartalma a fenti példa:
 ```
