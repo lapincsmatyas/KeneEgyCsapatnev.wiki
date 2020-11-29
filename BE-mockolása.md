@@ -1,6 +1,6 @@
 A backend mockolásához a [JSON Server](https://github.com/typicode/json-server)-t használjuk.
 
-Telepítése: npm install -g json-server
+Telepítése: `npm install -g json-server`
 
 Az src/mock/mock_objects.json fáljban találhatóak az objektumok, amiket a szerver visszaküld a kérésekkor.
 
