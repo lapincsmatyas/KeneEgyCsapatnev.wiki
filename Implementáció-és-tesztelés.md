@@ -1,4 +1,3 @@
-[Fejlesztői dokumentáció](https://github.com/lapincsmatyas/KeneEgyCsapatnev/wiki/Fejleszt%C5%91i-dokument%C3%A1ci%C3%B3)
 # Feladatkiírás
 A harmadik fázis a végleges projektleadás. Ekkorra a rendszer egészének működőképesnek kell lennie (gitben), és az ehhez tartozó dokumentumoknak is el kell készülniük (wikiben). A projektet a félév végén be kell mutatni működés közben. A leadás előtt várunk egy felosztást (százalékban), hogy melyik csapattag mennyit dolgozott a projekten, ami alapján a végső pontszámból részesülni fog.
 
