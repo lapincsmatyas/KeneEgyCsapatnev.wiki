@@ -31,3 +31,9 @@ A frontendhez szükséges Angular keretrendszer felállításához tartozó rés
 A tervezési fázisban leírtak szerint a funkcionális követelmányeknek való megfelelést unit-tesztekkel ellenőriztük. A backendhez tartozó JUnit tesztek a [caff-backend/src/test](https://github.com/lapincsmatyas/KeneEgyCsapatnev/tree/main/caff-backend/src/test/java/com/example/caffbackend) mappa alatt találhatók.
 # Tanulság
 Habár a feladat első fázisában úgy éreztük, hogy kellőképpen átlátjuk, mivel fog járni a teljes megvalósítás, a valóságban több, különböző problémával is szembesülnünk kellett. 
+
+Bár tervezésnél igyekeztünk a lényeges, biztonsági szempontból kiemelten fontos elemeket is részletesen taglalni, ahhoz, hogy egyáltalán eljussunk ezekhez, fel kellett építeni a teljes vázat, amit ezek az elemek használnak. Ez a vártnál több időt igényelt, mert ugyan tisztában voltunk vele, hogy azokkal a technológiákkal kell dolgoznunk, amelyeket előre meghatároztunk, későn jöttünk rá, hogy a kellő gyakorlat hiánya miatt az alapvető funkciók megvalósítása a vártnál több időt fog igénybe venni.
+
+További nehézséget okozott, hogy a rendszer bizonyos részei egymásra épültek, ezáltal sokszor megnehezítve a csapattagok párhuzamos munkáját. Igyekeztünk ezt kellő kommunikációval megoldani, de az időtervet így is felborította az egymás munkájára várás illetve a szükséges mockok felállítása.
+
+Összességében hasznos tapasztalatot szereztünk arról, hogy milyen gyakorlati nehézségek merülnek fel egy ilyen jellegű projektnél, továbbá, hogy hiába tudtuk, hogy mire kellene fektetni a hangsúlyt, a rossz időbeosztásunk miatt erre kevesebb lehetőségünk jutott, mint szerettük volna.
