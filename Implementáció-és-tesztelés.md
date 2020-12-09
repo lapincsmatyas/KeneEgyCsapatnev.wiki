@@ -6,7 +6,7 @@ Ebben a fázisban a feladat a webshop megvalósítása volt, melyhez egyrészt a
 ## Backend
 A backendet Java Spring használatával valósítottuk meg, felhasználva a Spring Security adta lehetőségeket a bizonsági célok eléréséhez.
 
-Mivel a tervezési fázis alatt különböző felhasználói role-okanak eltérő use-case-eket adtunk meg, így token alapú authentikáció mellett döntöttünk a felhasználók bejelentezési állapotának nyilvántartásához.
+Mivel a tervezési fázis alatt különböző felhasználói role-okanak eltérő use-case-eket adtunk meg, így token alapú authentikáció mellett döntöttünk a felhasználók bejelentezési állapotának nyilvántartásához. A megvalóstásához JWT token mellett döntöttünk, melyet helyes bejelentkezési adatok esetén generálunk és küldünk vissza, belerakva a felhasználó ID-jét, felhasználónevét, e-mailjét és a felhasználóhoz tartozó role-okat.
 
 Ezt követően a különböző use-case-ekhez tartozó hozzáférési end-pointok meghatározása következett, mely egy swagger fájlban lett definiálva. Négy, funkcionálisan jól elkülöníthető end-point lett meghatározva, ezek alá kerültek be az adott kategóriákhoz tartozó esetek:
   * auth
@@ -24,6 +24,10 @@ A frontend webes felületen, Angular felhasználásával került megvalósítás
 
 Mivel a backend és a frontend fejlesztése párhuzamosan történt, ezért kezdetben egy mockolt backend segítségével alakítottuk a frontendet, hogy aztán fokokzatosan térjünk át a tényleges backend használatára, ahogyan a funkciók sorban implementálásra kerültek.
 
+Biztonsági szempontból lényeges elem volt az authorizáció helyes megvalósítása, melynek értelmében a felhasználó által elérni kívánt oldalak hozzáférhetősége a JWT tokenből kapott felhasználói role ellenőrzéséhez lett kötve. A tisztább felület érdekében, amennyiben a felhasználónak nincs joga elérni egy oldalt, úgy az adott oldalhoz tartozó navigációs link nem is kerül megjelenítésre a felületen, amennyiben pedig url alapján mégis megpróbálná elérni azt, úgy az oldal átirányításra kerül a nyitóoldalra.
+
 A frontendhez szükséges Angular keretrendszer felállításához tartozó részletes útmutató [itt](https://github.com/lapincsmatyas/KeneEgyCsapatnev/wiki/Frontend-build-%C3%A9s-setup) található.
 # Tesztelés
 A tervezési fázisban leírtak szerint a funkcionális követelmányeknek való megfelelést unit-tesztekkel ellenőriztük. A backendhez tartozó JUnit tesztek a [caff-backend/src/test](https://github.com/lapincsmatyas/KeneEgyCsapatnev/tree/main/caff-backend/src/test/java/com/example/caffbackend) mappa alatt találhatók.
+# Tanulság
+Habár a feladat első fázisában úgy éreztük, hogy kellőképpen átlátjuk, mivel fog járni a teljes megvalósítás, a valóságban több, különböző problémával is szembesülnünk kellett. 
